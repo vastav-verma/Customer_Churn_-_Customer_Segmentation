@@ -2,6 +2,8 @@
 
 A complete end-to-end machine learning project for predicting customer churn using the **Telco Customer Churn dataset**. The project covers exploratory data analysis, data preprocessing, model building with Random Forest, cross-validation, ROC-AUC evaluation, customer segmentation using K-Means clustering, and a **live Streamlit web app** for real-time churn prediction.
 
+Demo Link: https://customerchurnandsegmentation1.streamlit.app/
+
 ---
 
 ## 📁 Dataset
